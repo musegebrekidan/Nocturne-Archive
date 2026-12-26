@@ -558,7 +558,7 @@ main > img[width="400"] {
 }
 
 main > img[width="400"]:hover {
-    translate: -4px -4px;
+    
     filter: saturate(1.2) contrast(1.1);
 
   }
