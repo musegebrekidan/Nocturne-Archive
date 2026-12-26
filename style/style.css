@@ -377,7 +377,7 @@ main > section:not(.home-hero)[class$="-hero"] {
 }
 
 .contact-hero {
-    grid-template-columns: 400px 200px;
+    grid-template-columns: 400px 100px;
 }
 
 main > section:not(.home-hero)[class$="-hero"] > div[class$="-hero-copy"] {
@@ -543,14 +543,14 @@ nav a[aria-current="page"] {
 }
 body {
     min-height: 100vh;
-    background: linear-gradient(160deg, #1e1424 0%, #17191d 100%, #6e33b6 90%) fixed;
+    background: linear-gradient(160deg, #17191d 0%, #17191d 100%, #6e33b6 90%) fixed;
 }
 
 main > img[width="400"] {
     padding: 6px;
-    background: linear-gradient(135deg, #c9a0ff4d, #771bda57, #3b0a7075);
+    background: linear-gradient(135deg, #0f09164d, #3c5079, #17191d);
     border: 4px solid #0d0d10;
-    box-shadow: 0 0 0 4px #9f45ff44, 12px 12px 0 4px #3b0a7000;
+    box-shadow: 0 0 0 4px hsla(269, 78%, 82%, 0.267), 12px 12px 0 4px #3b0a7000;
     margin: 20px 4px 36px;
     max-width: calc(100% - 20px);
     filter: saturate(0.85) contrast(1.1);
@@ -560,4 +560,24 @@ main > img[width="400"] {
 main > img[width="400"]:hover {
     translate: -4px -4px;
     filter: saturate(1.2) contrast(1.1);
+
+  }
+  main section.contact-hero .contact-hero-copy h2 {
+    font-size: 36px;
+    line-height: 1.1;
+}
+ input[type="submit"] {
+    background: #771bda;
+    border: 0;
+    box-shadow: 0 6px 0 #3c0a70;
+}
+
+input[type="submit"]:hover {
+    background: #8b2ff0;
+}
+
+input[type="submit"]:active {
+    background: #5c12ad;
+    transform: translateY(6px);
+    box-shadow: none;
 }
